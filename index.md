@@ -6,11 +6,11 @@ Minimal, runnable examples for the [msg688](https://msg688.com) SMS verification
 
 ## Guides
 
-1. [Receiving SMS Verification Codes with a US Number](us-number-verification.md)
-2. [Writing a Reliable SMS Verification Client in Python](reliable-python-client.md)
-3. [Why ChatGPT, Google and WhatsApp Reject Your Virtual Number](why-virtual-numbers-fail.md)
-4. [Amazon Verification Numbers: A Practical Checklist](amazon-verification-checklist.md)
-5. [The Cost Math of Renting a US Number](us-number-cost-math.md)
+1. [Receiving SMS Verification Codes with a US Number](articles/us-number-verification.html)
+2. [Writing a Reliable SMS Verification Client in Python](articles/reliable-python-client.html)
+3. [Why ChatGPT, Google and WhatsApp Reject Your Virtual Number](why-virtual-numbers-fail.html)
+4. [Amazon Verification Numbers: A Practical Checklist](amazon-verification-checklist.html)
+5. [The Cost Math of Renting a US Number](us-number-cost-math.html)
 
 ## Quick API sketch
 
