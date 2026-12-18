@@ -4,7 +4,9 @@ Minimal client examples for the **msg688** SMS verification API:
 buy a number, wait for the SMS code, then read your balance.
 
 - Site: https://msg688.com
-- API docs (Chinese): https://msg688.com/guides/bulk-api.html
+- API docs: https://msg688.com/apidoc
+- Public market data (19 Dec 2026): https://msg688.com/en/sms-verification-market-data-2026.html
+- Latest aggregated CSV: https://msg688.com/en/data/sms-verification-market-data-latest.csv
 - Auth: header `X-Api-Key: sk_xxx`
 - Billing: charged only when a number is actually delivered
 - Numbers are real carrier SIMs (non-VoIP), not public free numbers
