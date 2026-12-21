@@ -11,6 +11,7 @@ Minimal, runnable examples for the [msg688](https://msg688.com) SMS verification
 3. [Why ChatGPT, Google and WhatsApp Reject Your Virtual Number](why-virtual-numbers-fail.html)
 4. [Amazon Verification Numbers: A Practical Checklist](amazon-verification-checklist.html)
 5. [The Cost Math of Renting a US Number](us-number-cost-math.html)
+6. [Google Phone Verification: Why a Number Fails and How to Choose a Rental Length](articles/google-phone-verification-checklist-2026.html)
 
 ## Quick API sketch
 
