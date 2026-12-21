@@ -40,9 +40,9 @@ The verification code should appear in an order-specific page, not a public inbo
 4. If Google rejects the number, stop resending and use a fresh line.
 5. Renew before expiration if the account depends on the same number later.
 
-Check live Gmail / Google verification inventory and rental tiers: https://msg688.com/en/gmail-verification.html?utm_source=devto&utm_medium=article&utm_campaign=gmail_google_verification
+Check live Gmail / Google verification inventory and rental tiers: https://msg688.com/en/gmail-verification.html?utm_source=githubpages&utm_medium=article&utm_campaign=gmail_google_verification
 
-More on why numbers fail: https://msg688.com/en/non-voip-sms-verification-checklist-2026.html?utm_source=devto&utm_medium=article&utm_campaign=gmail_google_verification
+More on why numbers fail: https://msg688.com/en/non-voip-sms-verification-checklist-2026.html?utm_source=githubpages&utm_medium=article&utm_campaign=gmail_google_verification
 
 Disclosure: I work on msg688.com, which rents US T-Mobile SIM numbers for SMS verification. Acceptance is controlled by Google's own checks and rules.
 
