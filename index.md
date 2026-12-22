@@ -12,6 +12,7 @@ Minimal, runnable examples for the [msg688](https://msg688.com) SMS verification
 4. [Amazon Verification Numbers: A Practical Checklist](amazon-verification-checklist.html)
 5. [The Cost Math of Renting a US Number](us-number-cost-math.html)
 6. [Google Phone Verification: Why a Number Fails and How to Choose a Rental Length](articles/google-phone-verification-checklist-2026.html)
+7. [X (Twitter) Verification Code Not Received? Causes and Fixes](articles/x-twitter-verification-code-not-received-2026.html)
 
 ## Quick API sketch
 
